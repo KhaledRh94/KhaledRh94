@@ -15,6 +15,7 @@ Je me passionne pour la **simulation numérique** : éléments finis, mécanique
 |---|---|---|
 | [**Analyses éléments finis : convergence HEX/TET et thermomécanique**](https://github.com/KhaledRh94/fem-patran-nastran) | Structures, thermique | MSC Patran/Nastran, Python |
 | [**Étude CFD d'un profil NACA0015 sur 12 incidences, jusqu'au décrochage**](https://github.com/KhaledRh94/cfd-naca0015-starccm) | Aérodynamique | STAR-CCM+, Python |
+| [**Stabilité dynamique et qualités de vol d'un avion, avec amortisseur de lacet**](https://github.com/KhaledRh94/flight-dynamics-stability) | Mécanique du vol | MATLAB, Python |
 | [**Actionneur hydraulique de train d'atterrissage avec asservissement PID**](https://github.com/KhaledRh94/amesim-landing-gear-actuator) | Systèmes multi-physiques | Siemens AMESim, Python |
 | Bras robotisé : modélisation 3D et vérification par éléments finis | Conception mécanique | CATIA V5 |
 
